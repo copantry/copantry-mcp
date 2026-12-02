@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="CoPantry">
+  <!-- The CoPantry mark: the app icon's white fork and spoon on its orange-to-red diagonal. -->
+  <defs>
+    <linearGradient id="copantry-mark-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.4" stop-color="#FE9A53"/>
+      <stop offset="0.62" stop-color="#F44336"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="232" fill="url(#copantry-mark-fill)"/>
+  <path fill="#FFFFFF" d="M243 213H303V392H333V213H393V392H423V213H483V420C483 480 436 525 393 537V810H333V537C290 525 243 480 243 420Z"/>
+  <ellipse cx="661" cy="370" rx="120" ry="157" fill="#FFFFFF"/>
+  <rect x="631" y="500" width="60" height="310" fill="#FFFFFF"/>
+</svg>

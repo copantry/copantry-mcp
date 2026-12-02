@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "copantry": {
+      "type": "http",
+      "url": "https://api.copantry.com/mcp"
+    }
+  }
+}

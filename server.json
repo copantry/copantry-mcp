@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.copantry/copantry",
+  "title": "CoPantry",
+  "description": "Your household recipes, pantry, meal plan and shopping lists.",
+  "version": "3.1.0",
+  "websiteUrl": "https://www.copantry.com/mcp",
+  "icons": [
+    { "src": "https://www.copantry.com/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://api.copantry.com/mcp" }
+  ]
+}

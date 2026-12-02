@@ -1,0 +1,11 @@
+{
+  "name": "copantry",
+  "version": "3.1.0",
+  "description": "Your household's recipes, pantry, meal plan and shopping lists, from Gemini CLI.",
+  "contextFileName": "skills/copantry/SKILL.md",
+  "mcpServers": {
+    "copantry": {
+      "httpUrl": "https://api.copantry.com/mcp"
+    }
+  }
+}
