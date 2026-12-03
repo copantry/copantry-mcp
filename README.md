@@ -1,5 +1,7 @@
 # CoPantry MCP
 
+[![Listed on PickAPlugin](https://pickaplugin.com/badge/copantry.svg)](https://pickaplugin.com/p/copantry)
+
 Connect your AI assistant to [CoPantry](https://www.copantry.com): your household's recipes,
 pantry, meal plan and shopping lists.
 
