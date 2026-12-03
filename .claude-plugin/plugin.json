@@ -16,5 +16,9 @@
     "copantry meal plan",
     "copantry shopping list"
   ],
-  "privacyPolicyUrl": "https://www.copantry.com/privacy"
+  "privacyPolicyUrl": "https://www.copantry.com/privacy",
+  "displayName": "CoPantry",
+  "supportUrl": "https://www.copantry.com/support",
+  "documentationUrl": "https://www.copantry.com/mcp",
+  "termsOfServiceUrl": "https://www.copantry.com/terms"
 }
