@@ -45,3 +45,5 @@ is installed or executed on your machine.
 The server's network endpoint is `api.copantry.com` only; it needs your CoPantry sign-in and
 nothing else. Licence: MIT for the files here (see `LICENSE`); the CoPantry name and logo
 are trademarks of Copantry Ltd.
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/copantry-copantry-mcp-s8h6y7?v=cf034a616d34a726e2916e864de5f65d&variant=verified)](https://m8ven.ai/mcp/copantry-copantry-mcp-s8h6y7?s=readme)
