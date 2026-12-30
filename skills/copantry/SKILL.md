@@ -15,8 +15,9 @@ household; every change appears in the CoPantry apps on web, Android and iOS.
 
 ## Before you act
 
-1. **Read before you write.** Use `list_pantry`, `search_recipes`, `get_recipe_details`,
-   `get_meal_plan` and `get_shopping_lists` to find ids. Never guess an id.
+1. **Read before you write.** Use `get_household_context`, `list_pantry`, `search_recipes`,
+   `get_recipe_details`, `get_meal_plan` and `get_shopping_lists` to find ids. Never guess
+   an id.
 2. **Confirm destructive actions** (`delete_*`, `confirm_meal`, which deducts the pantry,
    `discard_meal`, visibility changes) with the user first.
 3. **Recipes keep their language.** Never translate a recipe's content unless the user
@@ -28,11 +29,12 @@ household; every change appears in the CoPantry apps on web, Android and iOS.
 
 ## Common flows
 
-- *What can I cook tonight?* `list_pantry` (soonest expiry first) → `search_recipes`
-  with those ingredients → `get_recipe_details` for the best two or three.
+- *What can I cook tonight?* `find_cookable_recipes` (what the pantry covers, food that
+  runs out soon first) → `get_recipe_details` for the one the user picks.
 - *Save this recipe:* `import_recipe_from_url` → `get_import_status` until done.
-- *Plan the week and shop:* `plan_meal` per day → `generate_shopping_list` →
-  `create_shopping_list` with the missing lines.
+- *Plan the week and shop:* `get_household_context` → `plan_meals` for the week →
+  `generate_shopping_list` with a list to save into.
+- *Shop for one recipe:* `get_missing_ingredients` → `add_shopping_list_items`.
 - *We cooked it:* `get_meal_plan` → `confirm_meal` (after the user confirms).
 
 Documentation and the full tool list: https://www.copantry.com/mcp

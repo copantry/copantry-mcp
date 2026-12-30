@@ -1,6 +1,6 @@
 {
   "name": "copantry",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "description": "CoPantry for your household: search and save recipes, check the pantry and what expires soon, plan meals on the shared calendar and build a shopping list for what is missing, through the hosted CoPantry MCP server at api.copantry.com. Sign in with your CoPantry account on first connect.",
   "author": {
     "name": "CoPantry",
